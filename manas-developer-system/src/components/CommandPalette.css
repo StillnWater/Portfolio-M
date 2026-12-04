@@ -58,7 +58,8 @@
   border: 0;
   color: #f3eddf;
   flex: 1;
-  font: 500 14px/1.4 inherit;
+  font: inherit;
+  font-size: 14px;
   min-width: 0;
   outline: none;
 }
