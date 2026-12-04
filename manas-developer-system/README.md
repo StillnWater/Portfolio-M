@@ -1,32 +1,40 @@
-# React + TypeScript + Vite
+# Manas Developer System
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive portfolio built as a game-inspired developer status screen. It presents projects, abilities, profile signals, and contact links as a navigable system interface.
 
-Currently, two official plugins are available:
+## Experience
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **System overview:** a computed core index and tier, derived from the portfolio's configured signals.
+- **Ability matrix:** searchable skill entries with supporting evidence.
+- **Project archive:** a browsable project collection with connected skills.
+- **Cinematic environment:** Three.js world elements, a particle field, scroll-reactive interactions, and motion transitions.
+- **Keyboard command palette:** press `Ctrl+K` or `⌘K` to search sections and open GitHub or LinkedIn. Use the arrow keys to move, Enter to open, and Escape to close.
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+cd manas-developer-system
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Create a production build with:
+
+```bash
+npm run build
+```
+
+Run the configured linter with:
+
+```bash
+npm run lint
+```
+
+## Project details
+
+The project uses React, TypeScript, Vite, Framer Motion, GSAP, Three.js, and Lucide icons. Portfolio content is maintained in `src/data`; visual components and interaction hooks live in `src/components` and `src/hooks`.
+
+## Links
+
+- GitHub: [StillnWater](https://github.com/StillnWater)
+- LinkedIn: [Manas Bhasker](https://www.linkedin.com/in/manas-bhasker-6a6b28395)
