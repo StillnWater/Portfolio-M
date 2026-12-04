@@ -16,6 +16,18 @@
   z-index: 45;
 }
 .command-trigger span { font-size: 9px; font-weight: 800; }
+.sr-only {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
 .command-trigger kbd, .command-footer kbd {
   background: rgba(194, 164, 97, .14);
   border: 1px solid rgba(194, 164, 97, .27);
