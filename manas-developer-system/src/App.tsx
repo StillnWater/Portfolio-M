@@ -11,6 +11,7 @@ import { coreSignals, coreWeights, weights } from './data/systemConfig'
 import { skills, skillCategories } from './data/skills'
 import { NeuralParticleField } from './components/NeuralParticleField'
 import { FantasyWorld } from './components/FantasyWorld'
+import { CommandPalette } from './components/CommandPalette'
 import { useScrollSystem } from './hooks/useScrollSystem'
 import './App.css'
 
@@ -114,6 +115,7 @@ function App() {
   return (
     <>
       <NeuralParticleField coreRef={coreRef} scrollProgressRef={scrollProgressRef} />
+      <CommandPalette />
 
       <div className="scroll-state" data-scroll-state="top" aria-live="polite">
         <span className="scroll-state-line" />
