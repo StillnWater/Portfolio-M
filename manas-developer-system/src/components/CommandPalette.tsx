@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react'
 import { ArrowRight, Command, Search, X } from 'lucide-react'
 import './CommandPalette.css'
 
@@ -75,7 +75,7 @@ export function CommandPalette() {
     window.open(item.target, '_blank', 'noopener,noreferrer')
   }
 
-  function handleInputKeyDown(event: React.KeyboardEvent<HTMLInputElement>) {
+  function handleInputKeyDown(event: KeyboardEvent<HTMLInputElement>) {
     if (event.key === 'ArrowDown') {
       event.preventDefault()
       setActiveIndex((current) => Math.min(current + 1, filteredCommands.length - 1))
